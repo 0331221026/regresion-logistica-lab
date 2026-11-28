@@ -1,0 +1,1 @@
+Consulta README.md para la publicación en GitHub y Streamlit, ejecución local y permisos de datos.
