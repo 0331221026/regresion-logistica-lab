@@ -1,0 +1,102 @@
+{
+  "n": 250,
+  "nulos": 0,
+  "duplicados": 0,
+  "original": {
+    "0": 193,
+    "1": 57
+  },
+  "train_count": {
+    "0": 154,
+    "1": 46
+  },
+  "test_count": {
+    "0": 39,
+    "1": 11
+  },
+  "balance": {
+    "0": 154,
+    "1": 154
+  },
+  "train": {
+    "Exactitud": 0.755,
+    "Precisión": 0.48,
+    "Sensibilidad": 0.782608695652174,
+    "Especificidad": 0.7467532467532467,
+    "F1": 0.5950413223140496,
+    "ROC_AUC": 0.8282044042913608,
+    "TN": 115,
+    "FP": 39,
+    "FN": 10,
+    "TP": 36
+  },
+  "test": {
+    "Exactitud": 0.62,
+    "Precisión": 0.3333333333333333,
+    "Sensibilidad": 0.7272727272727273,
+    "Especificidad": 0.5897435897435898,
+    "F1": 0.45714285714285713,
+    "ROC_AUC": 0.7645687645687645,
+    "TN": 23,
+    "FP": 16,
+    "FN": 3,
+    "TP": 8
+  },
+  "base": {
+    "Exactitud": 0.78,
+    "Precisión": 0.5,
+    "Sensibilidad": 0.36363636363636365,
+    "Especificidad": 0.8974358974358975,
+    "F1": 0.42105263157894735,
+    "ROC_AUC": 0.7529137529137528,
+    "TN": 35,
+    "FP": 4,
+    "FN": 7,
+    "TP": 4
+  },
+  "coef": {
+    "Antiguedad_Meses": -1.0083366398059446,
+    "Pago_Mensual_USD": 0.13275145533063604,
+    "Reclamaciones_3M": 0.711623208943578,
+    "Uso_App_Dias_Mes": -1.3009255898148564
+  },
+  "intercepto": -0.6496629761003353,
+  "medias": {
+    "Antiguedad_Meses": 36.68,
+    "Pago_Mensual_USD": 69.60709999999999,
+    "Reclamaciones_3M": 0.84,
+    "Uso_App_Dias_Mes": 15.46
+  },
+  "escalas": {
+    "Antiguedad_Meses": 21.478072539220086,
+    "Pago_Mensual_USD": 28.616536453421475,
+    "Reclamaciones_3M": 0.8452218643646175,
+    "Uso_App_Dias_Mes": 8.809562985755877
+  },
+  "rangos": {
+    "Antiguedad_Meses": {
+      "min": 1,
+      "max": 71
+    },
+    "Pago_Mensual_USD": {
+      "min": 21.53,
+      "max": 119.46
+    },
+    "Reclamaciones_3M": {
+      "min": 0,
+      "max": 3
+    },
+    "Uso_App_Dias_Mes": {
+      "min": 0,
+      "max": 30
+    }
+  },
+  "nuevo": {
+    "Antiguedad_Meses": 12.0,
+    "Pago_Mensual_USD": 90.0,
+    "Reclamaciones_3M": 3.0,
+    "Uso_App_Dias_Mes": 5.0
+  },
+  "score": 0.981418444812922,
+  "clase": 1
+}
